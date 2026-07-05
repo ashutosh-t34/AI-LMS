@@ -109,42 +109,87 @@ The goal was also to improve my practical understanding of building complete pro
 - Quiz and assessment module
 - Deployment using cloud services
 
----
 
 ## Status
 
 Project is actively under development 
 
 
-
 ---
 
----
+# 📸 Project Screenshots
 
-## 📸 Application Screenshots
+A quick overview of the main features and user interface of the AI Powered Learning Management System.
 
 
-### 🚀 Landing & Login Page
+## 🚀 Landing Page & Authentication
+
+The application starts with a modern authentication page where students can create an account and securely login into the learning platform.
 
 ![Login Page](screenshots/login.png)
 
 
-### 📊 Student Dashboard
+---
 
-![Dashboard](screenshots/dashboard.png)
+## 📊 Student Dashboard
+
+The dashboard gives students a complete overview of their learning journey including total courses, enrolled courses and AI powered learning options.
+
+![Student Dashboard](screenshots/dashboard.png)
 
 
-### 📚 Course Enrollment
+---
+
+## 📚 Course Management
+
+Students can explore available courses, view course details and enroll into courses based on their learning goals.
 
 ![Courses](screenshots/courses.png)
 
 
-### 🎓 Learning Module
+---
+
+## 🎓 My Learning Section
+
+Enrolled courses are displayed separately where students can continue their learning progress anytime.
+
+![My Courses](screenshots/mycourses.png)
+
+
+---
+
+## ▶️ Lesson Management
+
+Each course contains structured lessons where students can watch learning content and mark lessons as completed.
 
 ![Lessons](screenshots/lessons.png)
 
 
-### 🏆 Certificate Generation
+---
+
+## 📈 Progress Tracking
+
+The system tracks completed lessons and calculates course completion progress automatically.
+
+![Progress](screenshots/progress.png)
+
+
+---
+
+## 🏆 Certificate Generation
+
+After completing the course, students can generate and download a course completion certificate.
 
 ![Certificate](screenshots/certificate.png)
 
+
+---
+
+## 🤖 AI Recommendation Module
+
+AI module helps provide intelligent learning recommendations based on student skills and learning progress.
+
+![AI Recommendation](screenshots/ai.png)
+
+
+---
