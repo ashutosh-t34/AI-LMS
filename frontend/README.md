@@ -1,16 +1,116 @@
-# React + Vite
+# 🎓 AI Powered Learning Management System (AI LMS)
 
-This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
+AI LMS is a full stack web application built to provide a smarter and more personalized learning experience for students.
 
-Currently, two official plugins are available:
+The idea behind building this project was to create a platform where students can explore courses, enroll in them, track their learning progress and receive intelligent course recommendations based on their skills and goals.
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Oxc](https://oxc.rs)
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/)
+---
 
-## React Compiler
+## 👨‍💻 Built By
 
-The React Compiler is not enabled on this template because of its impact on dev & build performances. To add it, see [this documentation](https://react.dev/learn/react-compiler/installation).
+**Ashutosh Tripathi**
 
-## Expanding the ESLint configuration
+Full Stack Web Development Project
 
-If you are developing a production application, we recommend using TypeScript with type-aware lint rules enabled. Check out the [TS template](https://github.com/vitejs/vite/tree/main/packages/create-vite/template-react-ts) for information on how to integrate TypeScript and [`typescript-eslint`](https://typescript-eslint.io) in your project.
+---
+
+## Features
+
+# Student Features
+
+- User Registration and Login
+- Secure authentication using JWT
+- Browse available courses
+- Enroll into courses
+- Access course lessons
+- Track learning progress
+- Mark lessons as completed
+- Generate course completion certificate
+
+---
+
+## Admin Features
+
+- Admin Dashboard
+- Create new courses
+- Add lessons into courses
+- Manage LMS content
+
+---
+
+# AI Features
+
+- AI based course recommendation system
+- Suggests courses according to:
+  - Student skills
+  - Learning goals
+  - Career interests
+
+---
+
+##  Tech Stack Used
+
+### Frontend
+
+- React.js
+- React Router
+- Axios
+- CSS
+
+### Backend
+
+- Node.js
+- Express.js
+- REST APIs
+- JWT Authentication
+
+### Database
+
+- PostgreSQL
+- Sequelize ORM
+
+### AI Service
+
+- FastAPI
+- Python
+
+---
+
+ Project Modules
+
+The application contains:
+
+- Authentication System
+- Course Management System
+- Enrollment System
+- Lesson Management
+- Progress Tracking
+- Certificate Generation
+- AI Recommendation Engine
+
+---
+
+## Why I Built This Project
+
+Online learning platforms usually provide the same content recommendations for every learner.
+
+This project focuses on creating a more personalized learning journey where technology and Artificial Intelligence can help students choose better learning paths.
+
+The goal was also to improve my practical understanding of building complete production-style applications using modern full stack technologies.
+
+---
+
+## 🔮 Future Improvements
+
+- Payment integration
+- Instructor dashboard
+- Advanced AI recommendation model
+- Video streaming support
+- Quiz and assessment module
+- Deployment using cloud services
+
+---
+
+## Status
+
+Project is actively under development 
