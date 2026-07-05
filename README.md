@@ -114,3 +114,37 @@ The goal was also to improve my practical understanding of building complete pro
 ## Status
 
 Project is actively under development 
+
+
+
+---
+
+---
+
+## 📸 Application Screenshots
+
+
+### 🚀 Landing & Login Page
+
+![Login Page](screenshots/login.png)
+
+
+### 📊 Student Dashboard
+
+![Dashboard](screenshots/dashboard.png)
+
+
+### 📚 Course Enrollment
+
+![Courses](screenshots/courses.png)
+
+
+### 🎓 Learning Module
+
+![Lessons](screenshots/lessons.png)
+
+
+### 🏆 Certificate Generation
+
+![Certificate](screenshots/certificate.png)
+
